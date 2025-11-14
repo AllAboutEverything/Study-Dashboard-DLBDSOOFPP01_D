@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "name": "Grundlagen der industriellen Softwaretechnik",
+        "semester": 1,
+        "lecturer": "Alan Turing",
+        "ects": 5,
+        "grade": 1.0,
+        "status": "Passed"
+    },
+    {
+        "id": 2,
+        "name": "Spezifikation",
+        "semester": 1,
+        "lecturer": "Friedrich Ludwig Bauer",
+        "ects": 5,
+        "grade": 3.0,
+        "status": "Passed"
+    },
+    {
+        "id": 3,
+        "name": "Requirements Engineering",
+        "semester": 1,
+        "lecturer": "Ada Lovelace",
+        "ects": 5,
+        "grade": 1.0,
+        "status": "Passed"
+    },
+    {
+        "id": 4,
+        "name": "IT-Architekturmanagement",
+        "semester": 2,
+        "lecturer": "Satoshi Nakamoto",
+        "ects": 5,
+        "grade": 2.0,
+        "status": "Passed"
+    },
+    {
+        "id": 5,
+        "name": "Grundlagen der objektorientierten Programmierung mit Java",
+        "semester": 2,
+        "lecturer": "Charles Babbage",
+        "ects": 5,
+        "grade": 1.0,
+        "status": "Passed"
+    },
+    {
+        "id": 6,
+        "name": "Datenmodellierung und Datenbanksysteme",
+        "semester": 2,
+        "lecturer": "Grace Hopper",
+        "ects": 5,
+        "grade": 2.0,
+        "status": "Passed"
+    },
+    {
+        "id": 7,
+        "name": "Datenstruktur und Java-Klassenbibliothek",
+        "semester": 3,
+        "lecturer": "James Gosling",
+        "ects": 5,
+        "grade": "",
+        "status": "In Progress"
+    },
+    {
+        "id": 8,
+        "name": "Ethik und Nachhaltigkeit in der IT",
+        "semester": 3,
+        "lecturer": "Linus Torvalds",
+        "ects": 5,
+        "grade": "",
+        "status": "In Progress"
+    },
+    {
+        "id": 9,
+        "name": "Algorithmen, Datenstrukturen und Programmiersprachen",
+        "semester": 3,
+        "lecturer": "Konrad Zuse",
+        "ects": 5,
+        "grade": 5.0,
+        "status": "Failed"
+    }
+]
